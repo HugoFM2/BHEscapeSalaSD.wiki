@@ -4,6 +4,9 @@
 4. Habilitar SSH e I2C no raspi config
 5. Instalar mosquitto: https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/
 6. Instalar git: `sudo apt install git`
+7. Criar o ambiente virtual( cd na pasta do git) e `python3 -m venv escapebhvenv`
+7.1 Obs.: A criacao do escapebhvenv tem que estar no usuario pi e todo o diretorio escapebh tambem
+8. Instalar requirements: `pip install -r requirements.txt`
 
 ## Criando Rede Wireless
 * Foi seguido esse tutorial para configuração do WiFI AP: [Clique aqui](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
@@ -41,3 +44,16 @@ wpa_key_mgmt=WPA-PSK
 wpa_pairwise=TKIP
 rsn_pairwise=CCMP
 ```
+## Configurando git
+```
+git config --global user.name "Your Name"
+git config --global user.email "youremail@yourdomain.com"
+git checkout -b trava-magnetica
+```
+
+## Adicionar programa para executar na inicialização
+https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/
+Utilizado metodo do rc.local
+
+`sudo bash /home/pi/escapebh/escapeiniciar`
+
