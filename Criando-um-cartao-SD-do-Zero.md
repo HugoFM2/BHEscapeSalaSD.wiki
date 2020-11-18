@@ -2,8 +2,8 @@
 2. Inicializar o cartao na raspberry pi.
 3. Executar '''sudo raspi config ''' e selecinoar o pais para configurar wifi - WLAN country
 4. Habilitar SSH e I2C no raspi config
-4. Instalar mosquitto: https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/
-
+5. Instalar mosquitto: https://randomnerdtutorials.com/how-to-install-mosquitto-broker-on-raspberry-pi/
+6. Instalar git: `sudo apt install git`
 
 ## Criando Rede Wireless
 * Foi seguido esse tutorial para configuração do WiFI AP: [Clique aqui](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
