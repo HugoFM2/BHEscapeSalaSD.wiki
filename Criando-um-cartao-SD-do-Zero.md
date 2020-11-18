@@ -55,5 +55,5 @@ git checkout -b trava-magnetica
 https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/
 Utilizado metodo do rc.local
 
-`sudo bash /home/pi/escapebh/escapeiniciar`
+`sudo bash /home/pi/escapebh/escapeiniciar &`
 
