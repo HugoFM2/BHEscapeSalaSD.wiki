@@ -57,3 +57,10 @@ Utilizado metodo do rc.local
 
 `sudo bash /home/pi/escapebh/escapeiniciar &`
 
+## Adicionar Websocket ao MQTT
+As Automacoes wireless, sao monitoradas atraves do websocket MQTT, portanto é preciso adiciona-lo ao mosquitto, para isso editar o arquivo mosquitto.conf no diretório /etc/mosquitto e incluir as seguintes linhas
+```
+listener 1883
+listener 9001
+```
+Após isso, reinicializar o mosquitto: sudo systemctl enable mosquitto.service
