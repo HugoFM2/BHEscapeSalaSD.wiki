@@ -62,5 +62,6 @@ As Automacoes wireless, sao monitoradas atraves do websocket MQTT, portanto é p
 ```
 listener 1883
 listener 9001
+protocol websockets
 ```
 Após isso, reinicializar o mosquitto: sudo systemctl enable mosquitto.service
